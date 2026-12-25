@@ -5,7 +5,7 @@ defaults:
 
 jobs:
   - name: weekly-report
-    cron: "03 16 * * 5"    # 标准 cron：周五 15:00
+    cron: "00 15 * * 5"    # 标准 cron：周五 15:00
     format: markdown      # 富文本：飞书以消息卡片渲染，钉钉/企微为原生 markdown
     title: 周报提醒
     message: 请及时更新周报：https://your-wiki-link
